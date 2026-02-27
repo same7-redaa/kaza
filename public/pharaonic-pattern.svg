@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" stroke="#b0764d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <!-- Ankh -->
+  <path d="M30 40 c-6 0 -10-6 -10-12 c0-12 20-12 20 0 c0 6 -4 12 -10 12 v25 m-12-15 h24" />
+  
+  <!-- Pyramid -->
+  <path d="M80 60 L90 40 L100 60 Z" />
+  <path d="M95 60 L102 48 L110 60 Z" />
+  <!-- Pyramid Texture Lines -->
+  <path d="M85 50 L95 50 M82 55 L98 55 M98 52 L106 52 M96 56 L108 56" />
+
+  <!-- Eye of Horus Outline -->
+  <path d="M15 95 q 15-20 30 0 q -15 20 -30 0" />
+  <circle cx="30" cy="95" r="4" />
+  <path d="M30 95 v15 m0-15 q 10 10 15 15" />
+  <path d="M10 88 h40" />
+
+  <!-- Lotus / Decorative -->
+  <path d="M90 105 c -15 -15 -10 -25 -10 -25 c 10 10 20 10 20 20 z" />
+  <path d="M90 105 c 15 -15 10 -25 10 -25 c -10 10 -20 10 -20 20 z" />
+  <path d="M90 105 v -25 m -5 -20 h 10" />
+</svg>
